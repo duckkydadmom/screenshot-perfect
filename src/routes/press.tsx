@@ -47,8 +47,8 @@ function PressPage() {
             </article>
           </div>
           <p className="sample-note">
-            Credentials supplied by CASTYLIVING. Publication links and verified review excerpts
-            forthcoming.
+            Credentials supplied by CASTYLIVING. Client review excerpts sourced from the official
+            CASTYLIVING profile. Publication links forthcoming.
           </p>
         </div>
         <ReviewsSection />

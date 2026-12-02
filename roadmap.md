@@ -6,4 +6,5 @@
 - [x] Verify desktop/mobile flows and lint
 - [x] Add Gia’s supplied portrait
 - [ ] Replace illustrative residences with verified listings, photos, prices, and specifications (awaiting client materials)
-- [ ] Add verified client reviews and publication links (awaiting client materials)
+- [ ] Add Christian M. and Julia O. review excerpts from the official CASTYLIVING profile
+- [ ] Add publication links for industry recognition (awaiting client materials)

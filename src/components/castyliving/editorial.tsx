@@ -130,19 +130,19 @@ export function ReviewsSection(): ReactElement {
   const [index, setIndex] = useState(0);
   const stories = [
     {
-      title: "A reputation built on relationships.",
-      text: "Thoughtful guidance. Fearless advocacy. A deeply personal commitment to your next chapter.",
-      label: "The CASTYLIVING approach",
+      title: "“Her assertive professionalism, strategic approach, transparency and attention to detail resulted in our home selling for $50,000 over ask.”",
+      text: "Hollywood Hills · Home sale · January 2024",
+      label: "Christian M. · 5-star client review",
     },
     {
-      title: "Exceptional representation, at every step.",
-      text: "From the first conversation to the final signature, your priorities remain at the center of every decision.",
-      label: "White-glove advisory",
+      title: "“Gia sold my condo in 60 days ! This is unreal in this difficult condo market.”",
+      text: "West Hollywood · Condo sale · January 2026",
+      label: "Julia O. · 5-star client review",
     },
     {
-      title: "Who you choose matters.",
-      text: "A designer’s perspective and a negotiator’s instinct — working together on your behalf.",
-      label: "Gia Casty · Compass",
+      title: "“What sets Gia apart is that she supports not just the deal, but the people involved.”",
+      text: "Beverly Crest · Bought & sold · December 2025",
+      label: "Zillow client · 5-star client review",
     },
   ];
   const story = stories[index];
@@ -181,7 +181,14 @@ export function ReviewsSection(): ReactElement {
             <ArrowRight />
           </Button>
         </div>
-        <p className="sample-note">Client review excerpts will be added upon verification.</p>
+        <div className="flex flex-wrap justify-center gap-5 mt-5">
+          <Button asChild variant="editorial" className="text-[10px]">
+            <a href="https://castyliving.com/reviews" target="_blank" rel="noopener noreferrer">Read the full client reviews <ArrowUpRight /></a>
+          </Button>
+          <Button asChild variant="editorial" className="text-[10px]">
+            <a href="https://www.zillow.com/profile/Gia%20L%20Casty" target="_blank" rel="noopener noreferrer">View Gia on Zillow <ArrowUpRight /></a>
+          </Button>
+        </div>
       </div>
     </section>
   );
