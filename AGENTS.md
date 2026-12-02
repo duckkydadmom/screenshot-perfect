@@ -52,3 +52,9 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+
+## Application structure
+- Keep shared public-site presentation under `src/components/castyliving` and give each named content area its own TanStack route, so navigation and metadata remain independent.
+- Keep collection data and status filtering in a browser-safe content module; illustrative residences must be labeled until client-verified property data is supplied.
+- Consultation forms prepare explicit mailto drafts rather than claiming message delivery or appointment confirmation; no external delivery service is configured.
+- Store app media as asset pointer JSON and render the returned URL so binaries remain outside the repository.
